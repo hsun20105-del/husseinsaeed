@@ -136,7 +136,7 @@ body{
 
 header{
 
-  position:fixed;
+  position:static\;
 
   width:100%;
 
